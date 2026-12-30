@@ -2,6 +2,9 @@
 
 **Experience, counted.** Counted turns professional licenses, certifications, and exams you already hold into a clear, sourced plan for college credit.
 
+- **Live site:** [counted-credit-planner.netlify.app](https://counted-credit-planner.netlify.app) (Netlify)
+- **Source:** [github.com/tempohadesvine-hash/counted-credit-planner](https://github.com/tempohadesvine-hash/counted-credit-planner)
+
 It is a greenfield React app with two halves:
 
 - **Explore** — a browsable catalog of 42 credentials (FAA pilot certificates, CompTIA and Cisco IT certifications, PMI and SHRM business credentials, NREMT/ISSA/AAPC health credentials, OSHA 30, and 25 International Baccalaureate Higher Level exams) showing how each converts to credit at each school that publishes an award. An IB credit estimator lets a student pick up to four HL subjects and scores to see the credits they can get to at Northampton Community College.
@@ -32,6 +35,12 @@ The site is a static Vite build, configured for Netlify in `netlify.toml`:
 - **Caching/headers:** fingerprinted `/assets/*` are cached for a year; basic security headers are set for all routes.
 
 There is no server, database, environment variable, or secret to configure. Hash-based routing means no rewrite rules are needed.
+
+The production site is published at [counted-credit-planner.netlify.app](https://counted-credit-planner.netlify.app). It is deployed from a local checkout with the Netlify CLI rather than Git-based continuous deployment:
+
+```bash
+npx netlify-cli@latest deploy --site counted-credit-planner --build --prod
+```
 
 ### Tests
 
